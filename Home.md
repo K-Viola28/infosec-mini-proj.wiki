@@ -1,6 +1,6 @@
-# Infosec Mini Projects
+# Infosec Mini Proj
 
-This Wiki provides documentation for the cybersecurity projects contained in the **Infosec Mini Projects** repository.
+This Wiki provides documentation for the cybersecurity projects contained in the **infosec-mini-proj** repository.
 
 The repository contains small, focused projects developed to explore practical concepts in information security, cybersecurity, networking, and security automation.
 
